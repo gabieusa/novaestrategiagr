@@ -37,9 +37,7 @@ const burger = document.getElementById('burgerBtn');
 
   const WHATSAPP_NUMBER = "5531988537546"; // TODO: substituir pelo número real da Nova Estratégia G&R (com DDI e DDD)
   function openWhatsApp(tipo){
-    const msg = tipo === 'mentoria'
-      ? "Olá! Quero saber mais sobre a Mentoria Premium individual do Mestre das Licitações."
-      : "Olá! Quero garantir meu acesso ao curso Mestre das Licitações (R$ 29,90).";
+    const msg = "Olá! Quero garantir meu acesso ao curso Mestre das Licitações (R$ 39,90).";
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
     window.open(url, '_blank');
   }
